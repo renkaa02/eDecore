@@ -1,0 +1,275 @@
+{
+  "users": [
+    {
+      "id": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "name": "renuka",
+      "email": "rennn02@gmail.com",
+      "passwordHash": "$2a$10$xOGjHpdBUvR5LKPQOh3lV.EnO/XkSgiDaxgJdSqM4OScJVvRHN/Ma",
+      "createdAt": "2026-11-11T09:05:36.780Z"
+    },
+    {
+      "id": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "name": "kanishk",
+      "email": "kanishk16@gmail.com",
+      "passwordHash": "$2a$10$Efg6QRwHqCINaUldpBk62era3p6.5xm49HLZbXc8UeVS21Uoqbs1W",
+      "createdAt": "2026-11-11T09:25:46.041Z"
+    },
+    {
+      "id": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "name": "reema",
+      "email": "reema56@gmail.com",
+      "passwordHash": "$2a$10$E/c7ayanLNM6ZU/nSZ2MG.l5k2Mp3JaieTNoxKr5YmUuB84MIBPpK",
+      "createdAt": "2026-11-12T03:45:51.785Z"
+    }
+  ],
+  "logins": [
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "at": "2026-11-11T09:05:36.780Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+      "type": "signup"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "at": "2026-11-11T09:25:46.041Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+      "type": "signup"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "at": "2026-11-12T03:45:51.785Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+      "type": "signup"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "at": "2026-11-12T03:47:40.924Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+      "type": "login"
+    }
+  ],
+  "events": [
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "bedroom"
+      },
+      "at": "2026-11-11T09:06:21.939Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "select_style",
+      "meta": {
+        "style": "pure-indian"
+      },
+      "at": "2026-11-11T09:06:31.437Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "select_palette",
+      "meta": {
+        "palette": "Plum Twilight"
+      },
+      "at": "2026-11-11T09:06:38.467Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "upload_photo",
+      "meta": {},
+      "at": "2026-11-11T09:08:29.207Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "bedroom",
+        "palette": "Plum Twilight",
+        "length": "14.9",
+        "width": "9.9"
+      },
+      "at": "2026-11-11T09:08:44.253Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "bedroom",
+        "palette": "Plum Twilight",
+        "length": "0",
+        "width": "0"
+      },
+      "at": "2026-11-11T09:09:36.094Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "select_palette",
+      "meta": {
+        "palette": "Sage & Stone"
+      },
+      "at": "2026-11-11T09:09:52.928Z"
+    },
+    {
+      "userId": "463c334d-7d29-49c9-b646-c46874d76ed3",
+      "email": "rennn02@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "bedroom",
+        "palette": "Sage & Stone",
+        "length": "0",
+        "width": "0"
+      },
+      "at": "2026-11-11T09:09:54.485Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "washroom"
+      },
+      "at": "2026-11-11T09:25:54.371Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_style",
+      "meta": {
+        "style": "luxury"
+      },
+      "at": "2026-11-11T09:26:28.872Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_palette",
+      "meta": {
+        "palette": "Charcoal Mono"
+      },
+      "at": "2026-11-11T09:26:35.577Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "washroom",
+        "palette": "Charcoal Mono",
+        "length": "8",
+        "width": "10"
+      },
+      "at": "2026-11-11T09:26:49.149Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "select_style",
+      "meta": {
+        "style": "south-indian"
+      },
+      "at": "2026-11-12T03:45:57.646Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "washroom"
+      },
+      "at": "2026-11-12T03:46:01.499Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "kitchen"
+      },
+      "at": "2026-11-12T03:46:03.422Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "study"
+      },
+      "at": "2026-11-12T03:46:04.796Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "select_palette",
+      "meta": {
+        "palette": "Charcoal Mono"
+      },
+      "at": "2026-11-12T03:46:08.182Z"
+    },
+    {
+      "userId": "df2844e8-ebe1-46bb-a0c0-343bda88790e",
+      "email": "reema56@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "study",
+        "palette": "Charcoal Mono",
+        "length": "14",
+        "width": "11"
+      },
+      "at": "2026-11-12T03:46:10.928Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_style",
+      "meta": {
+        "style": "modern"
+      },
+      "at": "2026-11-12T05:08:02.672Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_room_type",
+      "meta": {
+        "room": "kitchen"
+      },
+      "at": "2026-11-12T05:08:03.441Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "select_palette",
+      "meta": {
+        "palette": "Coastal Cool"
+      },
+      "at": "2026-11-12T05:08:26.234Z"
+    },
+    {
+      "userId": "27e7e563-7847-488b-8b18-975d5635e9ef",
+      "email": "kanishk16@gmail.com",
+      "event": "generate_layout",
+      "meta": {
+        "room": "kitchen",
+        "palette": "Coastal Cool",
+        "length": "13.3",
+        "width": "8.9"
+      },
+      "at": "2026-11-12T05:09:46.348Z"
+    }
+  ]
+}
