@@ -1,0 +1,28 @@
+DATASET INFORMATION
+===================
+Dataset name: Interior Space Measurement Dataset
+Platform: Kaggle
+Publisher/account: renukape
+Dataset page: https://www.kaggle.com/datasets/renukape/interior-space-measurement-dataset
+
+INCLUDED DATA
+-------------
+The downloaded dataset archive is included in this folder:
+measurement's-20261109T183302Z-1-001.zip
+
+The archive contains 72 image files and one DOCX file (based on the archive
+contents at the time this project ZIP was prepared). The images include
+residential room and floor-plan references, such as bedroom, kitchen,
+washroom, storage-area and apartment-layout images.
+
+PROJECT RELEVANCE
+-----------------
+The dataset is a visual reference resource related to interior-space
+planning, room-layout exploration and the eDecor academic project:
+"Explainable AI Framework for Automated Interior Design, Lighting, and
+Space Utilization."
+
+The presence of the dataset in this submission does not imply that the
+current application automatically imports it or uses it to train an AI
+model. Refer to the source page for the dataset's authoritative description
+and licence. Follow the licence conditions when using or redistributing it.
